@@ -60,7 +60,7 @@ docker run --rm -v "$copy:/repo" -v sanzu-go-cache:/cache \
 for f in enrichers/port_service/port_service.go connect/enrichers/port_service.yaml; do
   [ -f "$copy/$f" ] || fail "$f was not written"
 done
-grep -q '"github.com/metajar/sanzu/enrichers/port_service"' "$copy/enrichers/build/connect/cmd/sanzu-connect/imports.go" ||
+grep -q '"github.com/henrynetworks/sanzu/enrichers/port_service"' "$copy/enrichers/build/connect/cmd/sanzu-connect/imports.go" ||
   fail "the Connect build does not import port_service"
 grep -q '^  port_service:$' "$copy/deploy/helm/sanzu/values.yaml" || fail "no enrichers.port_service block in values.yaml"
 ls "$copy"/clickhouse/migrations/03*_enrich_port_service.sql >/dev/null 2>&1 || fail "no migration for port_service"

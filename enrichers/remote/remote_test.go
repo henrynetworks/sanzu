@@ -13,9 +13,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/metajar/sanzu/enrichers/remote"
-	"github.com/metajar/sanzu/enrichers/sdk"
-	"github.com/metajar/sanzu/enrichers/sdk/sdktest"
+	"github.com/henrynetworks/sanzu/enrichers/remote"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk/sdktest"
 )
 
 type key struct {

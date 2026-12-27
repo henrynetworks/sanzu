@@ -40,8 +40,8 @@ One Dokploy **Application**, built from this repository's `Dockerfile`:
 
 1. In Dokploy, open (or create) a Project, then **Create Service → Application**. Name it `sanzu-docs`.
 2. **Provider: GitHub**. Choose the GitHub account connection (Dokploy's GitHub App) that can see
-   `metajar/sanzu`, then repository `sanzu`, branch `main`, **Build Path** `/pubhtml`. Save.
-   (A public repo can also use the **Git** provider with URL `https://github.com/metajar/sanzu.git`,
+   `henrynetworks/sanzu`, then repository `sanzu`, branch `main`, **Build Path** `/pubhtml`. Save.
+   (A public repo can also use the **Git** provider with URL `https://github.com/henrynetworks/sanzu.git`,
    branch `main`, build path `/pubhtml`.)
 3. **Build Type: Dockerfile**. **Dockerfile Path** `Dockerfile`; leave **Docker Context Path** empty
    (it defaults to the Dockerfile's folder) or set it to `.`; leave **Docker Build Stage** empty. Save.
@@ -115,7 +115,7 @@ Use these classes; the stylesheet has no others for page content.
 
 Rules the check enforces: relative links only inside the site, and link the file
 (`architecture/index.html`, not `architecture/`); external links only to `https://github.com/…`;
-links to this repo (`https://github.com/metajar/sanzu/blob/main/…`) must name a file that exists;
+links to this repo (`https://github.com/henrynetworks/sanzu/blob/main/…`) must name a file that exists;
 no `style=` attributes, inline scripts or event handlers (the Content-Security-Policy blocks them);
 every `<img>` has `alt`; ids are unique; `<main id="main" tabindex="-1">` stays as in the template
 (the skip link moves focus there).

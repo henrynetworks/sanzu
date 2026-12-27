@@ -10,7 +10,7 @@ import (
 
 	"github.com/redpanda-data/benthos/v4/public/service"
 
-	"github.com/metajar/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 )
 
 // fakeRuntime writes one column and one flag on every row it is given.

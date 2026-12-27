@@ -10,7 +10,7 @@ import (
 	"syscall"
 	"time"
 
-	sink "github.com/metajar/sanzu/enrichers/build/connect/sink"
+	sink "github.com/henrynetworks/sanzu/enrichers/build/connect/sink"
 )
 
 // logExit writes one logfmt line (the format of connect/pipeline*.yaml's logger) to w and the

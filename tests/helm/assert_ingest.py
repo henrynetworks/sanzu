@@ -97,7 +97,7 @@ def check_goflow2(docs, case):
     t.eq(dep["spec"]["replicas"], EXPECT_REPLICAS.get(case, (3, 3))[0], f"{case}: goflow2 replicas")
     c = container(dep, "goflow2")
     # the Sanzu build (goflow2/build/): a bare repository gets the chart's appVersion
-    t.eq(c.get("image"), "ghcr.io/metajar/sanzu-goflow2:" + lib.repo_file("VERSION").decode().strip(), f"{case}: goflow2 image")
+    t.eq(c.get("image"), "ghcr.io/henrynetworks/sanzu-goflow2:" + lib.repo_file("VERSION").decode().strip(), f"{case}: goflow2 image")
     args = c.get("args", [])
     # goflow2.queueSize bounds the per-listener decode queue (goflow2/README.md, "Queue bound");
     # default 1500, ingest-options sets 4096. Same flags as deploy/docker/collector.yaml.
@@ -193,7 +193,7 @@ def check_connect(docs, case):
     c = container(dep, "connect")
     eo = case not in AT_LEAST_ONCE
     # the Sanzu build, tagged with the chart's appVersion (the repo's VERSION)
-    t.eq(c.get("image"), "ghcr.io/metajar/sanzu-connect:" + lib.repo_file("VERSION").decode().strip(), f"{case}: connect image")
+    t.eq(c.get("image"), "ghcr.io/henrynetworks/sanzu-connect:" + lib.repo_file("VERSION").decode().strip(), f"{case}: connect image")
     cmd = (c.get("command") or []) + (c.get("args") or [])
     t.eq(cmd, ["run", "--chilled", "-r", "/connect/processors/*.yaml",
                "/connect/pipeline.yaml" if eo else "/connect/pipeline-at-least-once.yaml"],

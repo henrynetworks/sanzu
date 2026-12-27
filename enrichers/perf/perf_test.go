@@ -30,10 +30,10 @@ import (
 	"syscall"
 	"testing"
 
-	_ "github.com/metajar/sanzu/enrichers/customer"
-	_ "github.com/metajar/sanzu/enrichers/netbox"
-	"github.com/metajar/sanzu/enrichers/netbox/netboxtest"
-	"github.com/metajar/sanzu/enrichers/sdk"
+	_ "github.com/henrynetworks/sanzu/enrichers/customer"
+	_ "github.com/henrynetworks/sanzu/enrichers/netbox"
+	"github.com/henrynetworks/sanzu/enrichers/netbox/netboxtest"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 )
 
 const rowColumns = 45

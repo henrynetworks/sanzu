@@ -6,7 +6,7 @@ import (
 
 	"github.com/warpstreamlabs/bento/public/service"
 
-	"github.com/metajar/sanzu/enrichers/build/bento/engine"
+	"github.com/henrynetworks/sanzu/enrichers/build/bento/engine"
 )
 
 // probeCore reports whether the processor resource `name` (an enrich_*_core) is built. Bento

@@ -24,7 +24,7 @@ import (
 	"github.com/redpanda-data/benthos/v4/public/service"
 	_ "github.com/redpanda-data/connect/v4/public/components/prometheus"
 
-	core "github.com/metajar/sanzu/enrichers/sink"
+	core "github.com/henrynetworks/sanzu/enrichers/sink"
 )
 
 type muxFunc struct{ *http.ServeMux }

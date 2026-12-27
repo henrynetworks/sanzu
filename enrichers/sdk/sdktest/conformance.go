@@ -15,7 +15,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/metajar/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 	"gopkg.in/yaml.v3"
 )
 

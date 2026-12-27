@@ -18,7 +18,7 @@ import (
 
 	"github.com/redpanda-data/benthos/v4/public/service"
 
-	core "github.com/metajar/sanzu/enrichers/sink"
+	core "github.com/henrynetworks/sanzu/enrichers/sink"
 )
 
 func msgWith(body string, meta map[string]string) *service.Message {

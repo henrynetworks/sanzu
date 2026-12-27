@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/metajar/sanzu/enrichers/netbox/netboxtest"
-	"github.com/metajar/sanzu/enrichers/sdk"
-	"github.com/metajar/sanzu/enrichers/sdk/sdktest"
+	"github.com/henrynetworks/sanzu/enrichers/netbox/netboxtest"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk/sdktest"
 )
 
 const testToken = "0123456789abcdef"

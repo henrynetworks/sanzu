@@ -43,7 +43,7 @@ the dashboards.
 
 ## Operating Context
 
-Readers arrive from the GitHub repo (https://github.com/metajar/sanzu) or a direct link. Source of
+Readers arrive from the GitHub repo (https://github.com/henrynetworks/sanzu) or a direct link. Source of
 truth is the repo: `README.md`, `CHANGELOG.md`, `docs/` (PRD, schema, rollups, enrichment,
 onboarding, benchmarks, versions, release checklist) and `deploy/helm/README.md`. The site links
 back to the source file for every claim a reader may want to verify.

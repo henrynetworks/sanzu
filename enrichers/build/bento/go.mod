@@ -1,15 +1,15 @@
-module github.com/metajar/sanzu/enrichers/build/bento
+module github.com/henrynetworks/sanzu/enrichers/build/bento
 
 go 1.27.4
 
-replace github.com/metajar/sanzu/enrichers => ../..
+replace github.com/henrynetworks/sanzu/enrichers => ../..
 
-replace github.com/metajar/sanzu/enrichers/sink => ../../sink
+replace github.com/henrynetworks/sanzu/enrichers/sink => ../../sink
 
 require (
 	github.com/jhump/protoreflect v1.15.6
-	github.com/metajar/sanzu/enrichers v0.0.0
-	github.com/metajar/sanzu/enrichers/sink v0.0.0
+	github.com/henrynetworks/sanzu/enrichers v0.0.0
+	github.com/henrynetworks/sanzu/enrichers/sink v0.0.0
 	github.com/oschwald/geoip2-golang v1.9.0
 	github.com/warpstreamlabs/bento v1.23.0
 	google.golang.org/protobuf v1.36.12

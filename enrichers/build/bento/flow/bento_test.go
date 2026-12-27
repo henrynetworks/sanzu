@@ -12,7 +12,7 @@ import (
 	"encoding/hex"
 	"encoding/json"
 	"fmt"
-	"github.com/metajar/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 	"math/rand"
 	"os"
 	"path/filepath"
@@ -29,10 +29,10 @@ import (
 	_ "github.com/warpstreamlabs/bento/public/components/pure"
 	_ "github.com/warpstreamlabs/bento/public/components/pure/extended"
 
-	_ "github.com/metajar/sanzu/enrichers/build/bento/engine"
-	_ "github.com/metajar/sanzu/enrichers/build/bento/flow"
-	_ "github.com/metajar/sanzu/enrichers/customer"
-	_ "github.com/metajar/sanzu/enrichers/netbox"
+	_ "github.com/henrynetworks/sanzu/enrichers/build/bento/engine"
+	_ "github.com/henrynetworks/sanzu/enrichers/build/bento/flow"
+	_ "github.com/henrynetworks/sanzu/enrichers/customer"
+	_ "github.com/henrynetworks/sanzu/enrichers/netbox"
 )
 
 const repo = "../../../.."

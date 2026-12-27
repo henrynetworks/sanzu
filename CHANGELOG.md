@@ -7,6 +7,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follo
 
 ## [Unreleased]
 
+### Changed
+
+- The repository, the Go modules and the container images moved from `metajar` to `henrynetworks`: `github.com/henrynetworks/sanzu`,
+  `ghcr.io/henrynetworks/sanzu-connect` and `ghcr.io/henrynetworks/sanzu-goflow2`. The 0.2.0 and 0.2.1 images there are the same images (same digests).
+  An enricher of your own must import `github.com/henrynetworks/sanzu/enrichers/...`.
+
 ### Fixed
 
 - `make smoke` failed on a fresh clone, because it wanted a `.env` file. It uses the default ports now.

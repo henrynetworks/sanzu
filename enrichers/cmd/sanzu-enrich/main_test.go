@@ -12,7 +12,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/metajar/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 )
 
 func write(t *testing.T, path, body string) {

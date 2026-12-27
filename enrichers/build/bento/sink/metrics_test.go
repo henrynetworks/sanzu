@@ -24,7 +24,7 @@ import (
 	_ "github.com/warpstreamlabs/bento/public/components/pure"
 	"github.com/warpstreamlabs/bento/public/service"
 
-	core "github.com/metajar/sanzu/enrichers/sink"
+	core "github.com/henrynetworks/sanzu/enrichers/sink"
 )
 
 type muxFunc struct{ *http.ServeMux }

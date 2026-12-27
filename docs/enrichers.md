@@ -461,7 +461,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/metajar/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 )
 
 type Config struct{}
@@ -518,7 +518,7 @@ package port_service
 import (
 	"testing"
 
-	"github.com/metajar/sanzu/enrichers/sdk/sdktest"
+	"github.com/henrynetworks/sanzu/enrichers/sdk/sdktest"
 )
 
 func TestConformance(t *testing.T) {

@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/metajar/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 )
 
 // maxKeys bounds one lookup request.

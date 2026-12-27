@@ -1,3 +1,3 @@
-module github.com/metajar/sanzu/enrichers/sink
+module github.com/henrynetworks/sanzu/enrichers/sink
 
 go 1.27

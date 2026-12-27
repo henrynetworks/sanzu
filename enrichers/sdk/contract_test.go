@@ -9,8 +9,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/metajar/sanzu/enrichers/sdk"
-	"github.com/metajar/sanzu/enrichers/sdk/sdktest"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk/sdktest"
 )
 
 // private expects absence for addresses outside 10/8.

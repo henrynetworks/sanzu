@@ -44,7 +44,7 @@ counted as `behind` (a stall must not become a flood). `sent` counts only datagr
 sent N flows in M packets ...`. The same counters are on `:9102/metrics` (`sanzu_udpgen_flows_sent_total`, ...), which
 `measure.sh` reads.
 
-**Decoding verified.** Against the Sanzu goflow2 image (`ghcr.io/metajar/sanzu-goflow2:rc-2bcace8`, JSON to a file) in
+**Decoding verified.** Against the Sanzu goflow2 image (`ghcr.io/henrynetworks/sanzu-goflow2:rc-2bcace8`, JSON to a file) in
 Docker: 588 flows sent, 588 records out, `NETFLOW_V9` and `IPFIX` in about the right mix, `sampling_rate` 100, flow times
 current, `goflow2_flow_process_nf_flowset_records_total{type="DataFlowSet"}` = flows sent exactly (59,864 of 59,864 in
 the 5k/s run), no decoder errors.

@@ -22,7 +22,7 @@ import (
 
 	"github.com/warpstreamlabs/bento/public/service"
 
-	core "github.com/metajar/sanzu/enrichers/sink"
+	core "github.com/henrynetworks/sanzu/enrichers/sink"
 )
 
 const (

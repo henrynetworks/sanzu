@@ -5,7 +5,7 @@ import (
 
 	"github.com/redpanda-data/benthos/v4/public/service"
 
-	"github.com/metajar/sanzu/enrichers/build/connect/engine"
+	"github.com/henrynetworks/sanzu/enrichers/build/connect/engine"
 )
 
 // probeCore reports whether the processor resource `name` (an enrich_*_core) is built, building

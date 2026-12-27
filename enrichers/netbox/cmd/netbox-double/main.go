@@ -12,7 +12,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/metajar/sanzu/enrichers/netbox/netboxtest"
+	"github.com/henrynetworks/sanzu/enrichers/netbox/netboxtest"
 )
 
 func main() {

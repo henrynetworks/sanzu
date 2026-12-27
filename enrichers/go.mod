@@ -1,4 +1,4 @@
-module github.com/metajar/sanzu/enrichers
+module github.com/henrynetworks/sanzu/enrichers
 
 go 1.27.4
 

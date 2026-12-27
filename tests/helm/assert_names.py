@@ -175,7 +175,7 @@ for case in t.cases():
                 # "sanzu-connect" is also <release>-connect: the Deployment, Service, KafkaUser, ...
                 if s in objects:
                     continue
-                # the Connect image repository is ghcr.io/metajar/sanzu-connect
+                # the Connect image repository is ghcr.io/henrynetworks/sanzu-connect
                 if path[-1] == "image" and "/sanzu-connect:" in s:
                     continue
                 for n in old:

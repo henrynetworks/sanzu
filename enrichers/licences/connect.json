@@ -1,8 +1,8 @@
 {
   "own": [
-    "github.com/metajar/sanzu/enrichers",
-    "github.com/metajar/sanzu/enrichers/build/connect",
-    "github.com/metajar/sanzu/enrichers/sink"
+    "github.com/henrynetworks/sanzu/enrichers",
+    "github.com/henrynetworks/sanzu/enrichers/build/connect",
+    "github.com/henrynetworks/sanzu/enrichers/sink"
   ],
   "exceptions": [
     {"module": "github.com/gosimple/slug", "licence": "MPL-2.0", "reason": "unmodified; its source is named in the index"},

@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/metajar/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 )
 
 // Clock is a settable clock for sdk.RuntimeOptions.Now.

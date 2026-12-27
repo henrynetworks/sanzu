@@ -12,7 +12,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/metajar/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 )
 
 const (

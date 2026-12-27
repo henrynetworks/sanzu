@@ -42,7 +42,7 @@
       <kbd class="search-key" aria-hidden="true">/</kbd>
       <div id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden></div>
     </div>
-    <a class="masthead-link" href="https://github.com/metajar/sanzu"><svg class="icon" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="masthead-link-text">GitHub</span></a>
+    <a class="masthead-link" href="https://github.com/henrynetworks/sanzu"><svg class="icon" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="masthead-link-text">GitHub</span></a>
     <button class="theme-toggle js-only" type="button" aria-label="Switch colour theme" title="Switch colour theme"><svg class="icon" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
   </div>
 </header>
@@ -143,12 +143,12 @@
   <div class="sheet-cell sheet-cell-wide"><dt>Section</dt><dd>Reference</dd></div>
   <div class="sheet-cell"><dt>Sheet</dt><dd>4 of 5</dd></div>
   <div class="sheet-cell"><dt>Revision</dt><dd>0.2.1</dd></div>
-  <div class="sheet-cell sheet-cell-wide"><dt>Sources</dt><dd><a href="https://github.com/metajar/sanzu/blob/main/docs/versions.md">docs/<wbr>versions.md</a><a href="https://github.com/metajar/sanzu/blob/main/deploy/helm/sanzu/values.yaml">deploy/<wbr>helm/<wbr>sanzu/<wbr>values.yaml</a><a href="https://github.com/metajar/sanzu/blob/main/deploy/docker/collector.yaml">deploy/<wbr>docker/<wbr>collector.yaml</a><a href="https://github.com/metajar/sanzu/blob/main/deploy/docker/demo.yaml">deploy/<wbr>docker/<wbr>demo.yaml</a></dd></div>
+  <div class="sheet-cell sheet-cell-wide"><dt>Sources</dt><dd><a href="https://github.com/henrynetworks/sanzu/blob/main/docs/versions.md">docs/<wbr>versions.md</a><a href="https://github.com/henrynetworks/sanzu/blob/main/deploy/helm/sanzu/values.yaml">deploy/<wbr>helm/<wbr>sanzu/<wbr>values.yaml</a><a href="https://github.com/henrynetworks/sanzu/blob/main/deploy/docker/collector.yaml">deploy/<wbr>docker/<wbr>collector.yaml</a><a href="https://github.com/henrynetworks/sanzu/blob/main/deploy/docker/demo.yaml">deploy/<wbr>docker/<wbr>demo.yaml</a></dd></div>
 </dl>
 <!-- /site:sheet -->
 </header>
 
-<p>Every image, plugin and tool the repository uses is pinned to an exact version, so that what you run is what was tested. The versions were picked on 2026-12-04 unless a row says otherwise. The source is <a href="https://github.com/metajar/sanzu/blob/main/docs/versions.md"><code>docs/versions.md</code></a>.</p>
+<p>Every image, plugin and tool the repository uses is pinned to an exact version, so that what you run is what was tested. The versions were picked on 2026-12-04 unless a row says otherwise. The source is <a href="https://github.com/henrynetworks/sanzu/blob/main/docs/versions.md"><code>docs/versions.md</code></a>.</p>
 
 <h2 id="how-pins-change">How pins are updated</h2>
 <p>By hand: change the version in <code>docs/versions.md</code> and everywhere it is used, in the same change. Before a release, the checklist compares every image pin with <code>deploy/docker/*.yaml</code>, the chart's <code>images:</code> values and the tests (<a href="../contributing/index.html">Source, tests and CI</a>).</p>
@@ -163,7 +163,7 @@
     <tr><td>ClickHouse Keeper</td><td><code>clickhouse/clickhouse-keeper:26.8.55.16</code></td><td><code>clickhouse.yaml</code> (<code>clickhouse-keeper</code>)</td><td>Same version as the server.</td></tr>
     <tr><td>Kafka</td><td><code>apache/kafka:4.4.0</code></td><td><code>kafka.yaml</code> (<code>kafka</code>, <code>kafka-init</code>)</td><td>Official Apache image, KRaft single broker.</td></tr>
     <tr><td>Prometheus JMX exporter (javaagent)</td><td><code>jmx_prometheus_javaagent-1.7.0.jar</code>, sha256 <code>0ad843261c567d1924a017d542e14c40f2afff523d940c25ee000742fde4b3a9</code></td><td><code>kafka.yaml</code> (<code>kafka-jmx-agent</code> caches it, <code>kafka</code> loads it)</td><td>Docker broker JMX metrics (job <code>kafka-broker</code>). Apache-2.0. Without a jar of this checksum the broker starts without the agent, the target is down and <code>SanzuTargetDown</code> fires; an unverified jar is never loaded.</td></tr>
-    <tr><td>goflow2</td><td><code>ghcr.io/metajar/sanzu-goflow2</code> (Sanzu build of <code>netsampler/goflow2</code> v2.2.7, commit 74af41be)</td><td><code>collector.yaml</code> (<code>goflow2</code>), <code>deploy/helm/sanzu/values.yaml</code> <code>images.goflow2</code></td><td>Latest release (BSD-3-Clause) plus one patch to the Kafka producer (acks, retries, buffer, drop counter), built from <code>goflow2/build/</code> (<code>make goflow2-image</code>). Base images pinned by digest. No newer upstream tag exists; do not use <code>latest</code>/<code>v2</code>, which are not release builds. See <code>goflow2/README.md</code>.</td></tr>
+    <tr><td>goflow2</td><td><code>ghcr.io/henrynetworks/sanzu-goflow2</code> (Sanzu build of <code>netsampler/goflow2</code> v2.2.7, commit 74af41be)</td><td><code>collector.yaml</code> (<code>goflow2</code>), <code>deploy/helm/sanzu/values.yaml</code> <code>images.goflow2</code></td><td>Latest release (BSD-3-Clause) plus one patch to the Kafka producer (acks, retries, buffer, drop counter), built from <code>goflow2/build/</code> (<code>make goflow2-image</code>). Base images pinned by digest. No newer upstream tag exists; do not use <code>latest</code>/<code>v2</code>, which are not release builds. See <code>goflow2/README.md</code>.</td></tr>
     <tr><td>goflow2 <code>flow.proto</code></td><td>v2.2.7, commit 74af41be</td><td><code>connect/proto/flow.proto</code></td><td>Vendored unchanged; must match the goflow2 image. See <code>connect/proto/README.md</code>.</td></tr>
     <tr><td>Flow generator</td><td><code>networkstatic/nflow-generator@sha256:e8a187f9f68abc8bf45b26d2091a9dc3baa63feea5048d8608e1f42c2f6146fd</code></td><td><code>collector.yaml</code> (<code>generator</code>)</td><td>NetFlow v5, Apache-2.0. The only published tag is <code>latest</code> (2024-05-07), so it is pinned by digest. The Java IPFIX generator was dropped (it leaked memory; see <code>generator/README.md</code>).</td></tr>
     <tr><td>Demo exporters (<code>flowgen</code>)</td><td><code>python:3.13.18-alpine3.24</code> (same pin as the test image below)</td><td><code>demo.yaml</code> (<code>flowgen</code>)</td><td><code>generator/flowgen.py</code>, standard library only, no third-party encoder: sFlow v5, NetFlow v9 and IPFIX (hand-written; templates and sampling options re-sent every 10 s). Added in 0.1.1.</td></tr>
@@ -230,7 +230,7 @@
   <a class="pager-prev" href="../reference/helm-values.html" rel="prev"><span class="pager-dir">Previous</span><span class="pager-title">Helm values</span></a>
   <a class="pager-next" href="../reference/benchmarks.html" rel="next"><span class="pager-dir">Next</span><span class="pager-title">Benchmarks</span></a>
 </nav>
-<p class="billing"><a href="https://github.com/metajar/sanzu/edit/main/pubhtml/reference/versions.html">Edit this page on GitHub</a><span class="billing-sep" aria-hidden="true"></span><a href="https://github.com/metajar/sanzu/blob/main/pubhtml/reference/versions.html">View page source</a><span class="billing-sep" aria-hidden="true"></span><span>Documents Sanzu 0.2.1</span></p>
+<p class="billing"><a href="https://github.com/henrynetworks/sanzu/edit/main/pubhtml/reference/versions.html">Edit this page on GitHub</a><span class="billing-sep" aria-hidden="true"></span><a href="https://github.com/henrynetworks/sanzu/blob/main/pubhtml/reference/versions.html">View page source</a><span class="billing-sep" aria-hidden="true"></span><span>Documents Sanzu 0.2.1</span></p>
 <!-- /site:pagefoot -->
 </main>
 <!-- site:toc -->
@@ -252,8 +252,8 @@
     <img class="footer-mark" src="../assets/sanzu-mark.svg" alt="" width="28" height="28">
     <p class="footer-text">Sanzu is a self-hosted NetFlow, IPFIX and sFlow pipeline built from goflow2, Kafka, Redpanda Connect, ClickHouse and Grafana. Licensed under the Apache License 2.0.</p>
     <ul class="footer-links">
-      <li><a href="https://github.com/metajar/sanzu">Source on GitHub</a></li>
-      <li><a href="https://github.com/metajar/sanzu/blob/main/CHANGELOG.md">CHANGELOG.md</a></li>
+      <li><a href="https://github.com/henrynetworks/sanzu">Source on GitHub</a></li>
+      <li><a href="https://github.com/henrynetworks/sanzu/blob/main/CHANGELOG.md">CHANGELOG.md</a></li>
       <li><a href="../releases/index.html">Release notes</a></li>
     </ul>
   </div>

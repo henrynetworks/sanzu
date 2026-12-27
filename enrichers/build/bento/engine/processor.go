@@ -11,7 +11,7 @@ import (
 
 	"github.com/warpstreamlabs/bento/public/service"
 
-	"github.com/metajar/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 )
 
 // ProcessorName is the component name used in connect/processors/enrich_plugins.yaml.

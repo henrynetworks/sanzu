@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/metajar/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 )
 
 const benchKeys = 50_000

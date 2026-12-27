@@ -7,7 +7,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/metajar/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 )
 
 // TestRealNetBox runs against the NetBox that tests/netbox_real.sh starts and

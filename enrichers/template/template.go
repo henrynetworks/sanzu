@@ -17,7 +17,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/metajar/sanzu/enrichers/sdk"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 )
 
 // Name names the flag in enrich_missing, the metrics, the YAML file and the env

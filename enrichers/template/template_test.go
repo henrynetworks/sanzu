@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/metajar/sanzu/enrichers/sdk/sdktest"
+	"github.com/henrynetworks/sanzu/enrichers/sdk/sdktest"
 )
 
 // sanzu:begin fixtures

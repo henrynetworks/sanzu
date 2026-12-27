@@ -42,7 +42,7 @@
       <kbd class="search-key" aria-hidden="true">/</kbd>
       <div id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden></div>
     </div>
-    <a class="masthead-link" href="https://github.com/metajar/sanzu"><svg class="icon" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="masthead-link-text">GitHub</span></a>
+    <a class="masthead-link" href="https://github.com/henrynetworks/sanzu"><svg class="icon" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="masthead-link-text">GitHub</span></a>
     <button class="theme-toggle js-only" type="button" aria-label="Switch colour theme" title="Switch colour theme"><svg class="icon" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
   </div>
 </header>
@@ -143,25 +143,25 @@
   <div class="sheet-cell sheet-cell-wide"><dt>Section</dt><dd>Releases</dd></div>
   <div class="sheet-cell"><dt>Sheet</dt><dd>1 of 2</dd></div>
   <div class="sheet-cell"><dt>Revision</dt><dd>0.2.1</dd></div>
-  <div class="sheet-cell sheet-cell-wide"><dt>Sources</dt><dd><a href="https://github.com/metajar/sanzu/blob/main/CHANGELOG.md">CHANGELOG.md</a><a href="https://github.com/metajar/sanzu/blob/main/VERSION">VERSION</a></dd></div>
+  <div class="sheet-cell sheet-cell-wide"><dt>Sources</dt><dd><a href="https://github.com/henrynetworks/sanzu/blob/main/CHANGELOG.md">CHANGELOG.md</a><a href="https://github.com/henrynetworks/sanzu/blob/main/VERSION">VERSION</a></dd></div>
 </dl>
 <!-- /site:sheet -->
 </header>
 
-<p>What each version of Sanzu contains. Newest first. The full record is <a href="https://github.com/metajar/sanzu/blob/main/CHANGELOG.md"><code>CHANGELOG.md</code></a>. Terms such as Kafka, ClickHouse and DLQ are in the <a href="../learn/glossary.html">glossary</a>; the dead-letter queue (DLQ) is the Kafka topic that holds records Sanzu could not store.</p>
+<p>What each version of Sanzu contains. Newest first. The full record is <a href="https://github.com/henrynetworks/sanzu/blob/main/CHANGELOG.md"><code>CHANGELOG.md</code></a>. Terms such as Kafka, ClickHouse and DLQ are in the <a href="../learn/glossary.html">glossary</a>; the dead-letter queue (DLQ) is the Kafka topic that holds records Sanzu could not store.</p>
 
 <h2 id="v0.2.1">0.2.1 · 2026-12-25</h2>
-<p>Updates Redpanda Connect to 4.124.0 (was 4.121.0). No migration, no new or changed setting, no change to the stored rows; goflow2 is unchanged. From 0.2.0, run <code>helm upgrade</code> with your values file, or <code>make up</code> (<a href="https://github.com/metajar/sanzu/blob/main/deploy/helm/README.md#upgrading-an-existing-release">commands</a>). All pods restart, one at a time per component; Connect does not have to be stopped. A release that came from 0.1.1 needs <code>--force-conflicts</code> with Helm 4. From 0.1.1, follow the <a href="https://github.com/metajar/sanzu/blob/main/docs/upgrade-0.2.0.md">upgrade guide</a> first.</p>
+<p>Updates Redpanda Connect to 4.124.0 (was 4.121.0). No migration, no new or changed setting, no change to the stored rows; goflow2 is unchanged. From 0.2.0, run <code>helm upgrade</code> with your values file, or <code>make up</code> (<a href="https://github.com/henrynetworks/sanzu/blob/main/deploy/helm/README.md#upgrading-an-existing-release">commands</a>). All pods restart, one at a time per component; Connect does not have to be stopped. A release that came from 0.1.1 needs <code>--force-conflicts</code> with Helm 4. From 0.1.1, follow the <a href="https://github.com/henrynetworks/sanzu/blob/main/docs/upgrade-0.2.0.md">upgrade guide</a> first.</p>
 <ul>
   <li>Connect now has its own fix for offsets committed over the new owner of a partition, so Sanzu no longer patches its Kafka input. It also fixes a data race and the commit order of batches in that input.</li>
 </ul>
 
 <h2 id="v0.2.0">0.2.0 · 2026-12-24</h2>
-<p>Adds operations monitoring (Kafka lag in records and time, retention headroom, 23 operations alerts and a Sanzu operations dashboard) and accuracy guards. Delivery into ClickHouse is exactly-once for raw flows by default; the 0.1.x at-least-once pipeline stays as a selectable mode. Raw flows move to a cold disk after 3 days, and heavy searches get their own query lane. This release has migrations and needs Connect stopped during the upgrade: from 0.1.1, follow the <a href="https://github.com/metajar/sanzu/blob/main/docs/upgrade-0.2.0.md">upgrade guide</a>.</p>
+<p>Adds operations monitoring (Kafka lag in records and time, retention headroom, 23 operations alerts and a Sanzu operations dashboard) and accuracy guards. Delivery into ClickHouse is exactly-once for raw flows by default; the 0.1.x at-least-once pipeline stays as a selectable mode. Raw flows move to a cold disk after 3 days, and heavy searches get their own query lane. This release has migrations and needs Connect stopped during the upgrade: from 0.1.1, follow the <a href="https://github.com/henrynetworks/sanzu/blob/main/docs/upgrade-0.2.0.md">upgrade guide</a>.</p>
 <h3 id="v020-added">Added</h3>
 <ul>
   <li><strong>Native hot path</strong> (<code>sanzu_flow</code>), the new default. Connect CPU per stored row: 67 CPU-µs against 464 for the Bloblang form (6.9x less), exactly-once at 8,000 flows/s on the Docker load-test stack, same host state. The alert <code>SanzuFlowNativeFallback</code> says when flows take the Bloblang form.</li>
-  <li><strong>Exactly-once delivery into raw</strong>, the new default. Raw holds each record once across Connect kills, lost replies, replica crashes, rebalances and replays while the row is in raw; a power loss or host crash of a ClickHouse server can lose rows (see Known limitations). Rollups can differ from raw after a write fails inside ClickHouse, or when two Connect instances write one partition at once, for example in a rebalance; Sanzu repairs, counts or reports it. Conditions: <a href="https://github.com/metajar/sanzu/blob/main/docs/delivery.md"><code>docs/delivery.md</code></a>.</li>
+  <li><strong>Exactly-once delivery into raw</strong>, the new default. Raw holds each record once across Connect kills, lost replies, replica crashes, rebalances and replays while the row is in raw; a power loss or host crash of a ClickHouse server can lose rows (see Known limitations). Rollups can differ from raw after a write fails inside ClickHouse, or when two Connect instances write one partition at once, for example in a rebalance; Sanzu repairs, counts or reports it. Conditions: <a href="https://github.com/henrynetworks/sanzu/blob/main/docs/delivery.md"><code>docs/delivery.md</code></a>.</li>
   <li><strong>Tiered raw retention</strong> (3 days on the data disk, then a cold disk, deleted at 15 days) and a <strong>forensics query lane</strong> with its own ClickHouse user and Grafana data source. Dashboard queries are cached for 60 s.</li>
   <li><strong>Enrichers</strong> (NetBox device and interface, customer prefixes; all off by default), a Go SDK and an HTTP protocol for your own.</li>
   <li><strong>Collector placement</strong> as a Deployment or a DaemonSet, and detection of unknown or misattributed exporters (<code>SanzuUnknownExporter</code>, <code>SanzuExporterClusterAddress</code>). Connect logs why it exits, and <code>SanzuConnectRestartLoop</code> alerts on a restart loop.</li>
@@ -190,7 +190,7 @@
   <li>Docker: Grafana was OOM-killed at its 256M memory limit and restarted in a loop. The limit is now 512M (Helm: request 384Mi, limit 1Gi).</li>
 </ul>
 <h3 id="v020-upgrade">Upgrade from 0.1.1</h3>
-<p>Follow <a href="https://github.com/metajar/sanzu/blob/main/docs/upgrade-0.2.0.md"><code>docs/upgrade-0.2.0.md</code></a> (Helm and Docker). A plain <code>helm upgrade</code> is not enough: the guide adds a Secret key, applies the ClickHouseInstallation first, stops Connect while the migrations run, and afterwards lists and drops the renamed <code>system.*_0</code> log tables (on Docker it also restarts ClickHouse). Its Helm steps were followed end to end from 0.1.1 on the 3-node k3s lab (Helm 4); Helm 3, GitOps tools and the Docker steps as a whole are untested, and the guide says what else was not run. The steps in short, on this site: <a href="../operate/helm-install.html#upgrading-from-0-1-1">Install on Kubernetes</a>. Two changes are one-way: after migration <code>0213</code> you cannot return to a chart without tiered raw storage, and 5-minute sketches older than 30 days are deleted.</p>
+<p>Follow <a href="https://github.com/henrynetworks/sanzu/blob/main/docs/upgrade-0.2.0.md"><code>docs/upgrade-0.2.0.md</code></a> (Helm and Docker). A plain <code>helm upgrade</code> is not enough: the guide adds a Secret key, applies the ClickHouseInstallation first, stops Connect while the migrations run, and afterwards lists and drops the renamed <code>system.*_0</code> log tables (on Docker it also restarts ClickHouse). Its Helm steps were followed end to end from 0.1.1 on the 3-node k3s lab (Helm 4); Helm 3, GitOps tools and the Docker steps as a whole are untested, and the guide says what else was not run. The steps in short, on this site: <a href="../operate/helm-install.html#upgrading-from-0-1-1">Install on Kubernetes</a>. Two changes are one-way: after migration <code>0213</code> you cannot return to a chart without tiered raw storage, and 5-minute sketches older than 30 days are deleted.</p>
 <h3 id="v020-known-limitations">Known limitations</h3>
 <ul>
   <li>At-least-once mode still double counts after a crash.</li>
@@ -257,7 +257,7 @@
 </ul>
 <p>What 0.2.0 still leaves open: <a href="known-limitations.html">Known limitations</a>.</p>
 <h2 id="v0.1.0">0.1.0 · 2026-12-05</h2>
-<p>First release, for an internal <strong>pilot</strong> below the measured capacity (see <a href="#v010-sizing">Sizing</a>). Requirements are in <a href="https://github.com/metajar/sanzu/blob/main/docs/prd-netflow-pipeline.md"><code>docs/prd-netflow-pipeline.md</code></a>; versions in <a href="../reference/versions.html">Pinned versions</a>.</p>
+<p>First release, for an internal <strong>pilot</strong> below the measured capacity (see <a href="#v010-sizing">Sizing</a>). Requirements are in <a href="https://github.com/henrynetworks/sanzu/blob/main/docs/prd-netflow-pipeline.md"><code>docs/prd-netflow-pipeline.md</code></a>; versions in <a href="../reference/versions.html">Pinned versions</a>.</p>
 
 <h3 id="v010-added">Added</h3>
 <h4 id="docker-stack-milestone-1">Docker stack (milestone 1)</h4>
@@ -323,11 +323,11 @@
 
 <h2 id="how-versions-work">How versions work</h2>
 <ul>
-  <li>The file <a href="https://github.com/metajar/sanzu/blob/main/VERSION"><code>VERSION</code></a> is the single source of truth for the version.</li>
+  <li>The file <a href="https://github.com/henrynetworks/sanzu/blob/main/VERSION"><code>VERSION</code></a> is the single source of truth for the version.</li>
   <li>The Helm chart's <code>version</code> and <code>appVersion</code> equal it. <code>make test-release</code> checks this.</li>
   <li>Versions follow <a href="https://github.com/semver/semver">Semantic Versioning</a>. While on 0.x, a schema change that needs a migration, a changed <code>sanzu.flows</code> column or a renamed values key is at least a minor bump.</li>
   <li>The changelog follows the <a href="https://github.com/olivierlacan/keep-a-changelog">Keep a Changelog</a> format.</li>
-  <li>How a release is cut: <a href="https://github.com/metajar/sanzu/blob/main/docs/release-checklist.md"><code>docs/release-checklist.md</code></a>, summarised in <a href="../contributing/index.html">Source, tests and CI</a>.</li>
+  <li>How a release is cut: <a href="https://github.com/henrynetworks/sanzu/blob/main/docs/release-checklist.md"><code>docs/release-checklist.md</code></a>, summarised in <a href="../contributing/index.html">Source, tests and CI</a>.</li>
 </ul>
 
 </article>
@@ -336,7 +336,7 @@
   <a class="pager-prev" href="../reference/benchmarks.html" rel="prev"><span class="pager-dir">Previous</span><span class="pager-title">Benchmarks</span></a>
   <a class="pager-next" href="../releases/known-limitations.html" rel="next"><span class="pager-dir">Next</span><span class="pager-title">Known limitations</span></a>
 </nav>
-<p class="billing"><a href="https://github.com/metajar/sanzu/edit/main/pubhtml/releases/index.html">Edit this page on GitHub</a><span class="billing-sep" aria-hidden="true"></span><a href="https://github.com/metajar/sanzu/blob/main/pubhtml/releases/index.html">View page source</a><span class="billing-sep" aria-hidden="true"></span><span>Documents Sanzu 0.2.1</span></p>
+<p class="billing"><a href="https://github.com/henrynetworks/sanzu/edit/main/pubhtml/releases/index.html">Edit this page on GitHub</a><span class="billing-sep" aria-hidden="true"></span><a href="https://github.com/henrynetworks/sanzu/blob/main/pubhtml/releases/index.html">View page source</a><span class="billing-sep" aria-hidden="true"></span><span>Documents Sanzu 0.2.1</span></p>
 <!-- /site:pagefoot -->
 </main>
 <!-- site:toc -->
@@ -380,8 +380,8 @@
     <img class="footer-mark" src="../assets/sanzu-mark.svg" alt="" width="28" height="28">
     <p class="footer-text">Sanzu is a self-hosted NetFlow, IPFIX and sFlow pipeline built from goflow2, Kafka, Redpanda Connect, ClickHouse and Grafana. Licensed under the Apache License 2.0.</p>
     <ul class="footer-links">
-      <li><a href="https://github.com/metajar/sanzu">Source on GitHub</a></li>
-      <li><a href="https://github.com/metajar/sanzu/blob/main/CHANGELOG.md">CHANGELOG.md</a></li>
+      <li><a href="https://github.com/henrynetworks/sanzu">Source on GitHub</a></li>
+      <li><a href="https://github.com/henrynetworks/sanzu/blob/main/CHANGELOG.md">CHANGELOG.md</a></li>
       <li><a href="../releases/index.html">Release notes</a></li>
     </ul>
   </div>

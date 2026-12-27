@@ -28,11 +28,11 @@ import (
 	// protobuf: Connect publishes it only as part of pure/extended.
 	_ "github.com/redpanda-data/connect/v4/public/components/pure/extended"
 
-	_ "github.com/metajar/sanzu/enrichers/build/connect/engine"
+	_ "github.com/henrynetworks/sanzu/enrichers/build/connect/engine"
 	// sanzu_flow: the native pipeline hot path (connect/processors/flow.yaml).
-	_ "github.com/metajar/sanzu/enrichers/build/connect/flow"
+	_ "github.com/henrynetworks/sanzu/enrichers/build/connect/flow"
 	// sanzu_clickhouse output and sanzu_block input processor (exactly-once delivery).
-	_ "github.com/metajar/sanzu/enrichers/build/connect/sink"
+	_ "github.com/henrynetworks/sanzu/enrichers/build/connect/sink"
 )
 
 // Set by the linker (enrichers/build/Dockerfile).

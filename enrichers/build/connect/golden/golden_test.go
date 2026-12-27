@@ -45,13 +45,13 @@ import (
 	_ "github.com/redpanda-data/connect/v4/public/components/pure"
 	_ "github.com/redpanda-data/connect/v4/public/components/pure/extended"
 
-	_ "github.com/metajar/sanzu/enrichers/build/connect/engine"
-	_ "github.com/metajar/sanzu/enrichers/build/connect/flow"
-	_ "github.com/metajar/sanzu/enrichers/build/connect/sink"
-	_ "github.com/metajar/sanzu/enrichers/customer"
-	_ "github.com/metajar/sanzu/enrichers/netbox"
-	_ "github.com/metajar/sanzu/enrichers/remote"
-	"github.com/metajar/sanzu/enrichers/sdk"
+	_ "github.com/henrynetworks/sanzu/enrichers/build/connect/engine"
+	_ "github.com/henrynetworks/sanzu/enrichers/build/connect/flow"
+	_ "github.com/henrynetworks/sanzu/enrichers/build/connect/sink"
+	_ "github.com/henrynetworks/sanzu/enrichers/customer"
+	_ "github.com/henrynetworks/sanzu/enrichers/netbox"
+	_ "github.com/henrynetworks/sanzu/enrichers/remote"
+	"github.com/henrynetworks/sanzu/enrichers/sdk"
 )
 
 var update = flag.Bool("update", false, "rewrite testdata/golden.jsonl from the current pipeline output")

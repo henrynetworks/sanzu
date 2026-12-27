@@ -42,7 +42,7 @@
       <kbd class="search-key" aria-hidden="true">/</kbd>
       <div id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden></div>
     </div>
-    <a class="masthead-link" href="https://github.com/metajar/sanzu"><svg class="icon" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="masthead-link-text">GitHub</span></a>
+    <a class="masthead-link" href="https://github.com/henrynetworks/sanzu"><svg class="icon" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="masthead-link-text">GitHub</span></a>
     <button class="theme-toggle js-only" type="button" aria-label="Switch colour theme" title="Switch colour theme"><svg class="icon" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
   </div>
 </header>
@@ -143,7 +143,7 @@
   <div class="sheet-cell sheet-cell-wide"><dt>Section</dt><dd>Architecture</dd></div>
   <div class="sheet-cell"><dt>Sheet</dt><dd>3 of 5</dd></div>
   <div class="sheet-cell"><dt>Revision</dt><dd>0.2.1</dd></div>
-  <div class="sheet-cell sheet-cell-wide"><dt>Sources</dt><dd><a href="https://github.com/metajar/sanzu/blob/main/docs/enrichment.md">docs/<wbr>enrichment.md</a><a href="https://github.com/metajar/sanzu/blob/main/connect/processors/exporter.yaml">connect/<wbr>processors/<wbr>exporter.yaml</a><a href="https://github.com/metajar/sanzu/blob/main/connect/data/README.md">connect/<wbr>data/<wbr>README.md</a><a href="https://github.com/metajar/sanzu/blob/main/connect/data/geoip/README.md">connect/<wbr>data/<wbr>geoip/<wbr>README.md</a><a href="https://github.com/metajar/sanzu/blob/main/connect/data/exporters.csv">connect/<wbr>data/<wbr>exporters.csv</a></dd></div>
+  <div class="sheet-cell sheet-cell-wide"><dt>Sources</dt><dd><a href="https://github.com/henrynetworks/sanzu/blob/main/docs/enrichment.md">docs/<wbr>enrichment.md</a><a href="https://github.com/henrynetworks/sanzu/blob/main/connect/processors/exporter.yaml">connect/<wbr>processors/<wbr>exporter.yaml</a><a href="https://github.com/henrynetworks/sanzu/blob/main/connect/data/README.md">connect/<wbr>data/<wbr>README.md</a><a href="https://github.com/henrynetworks/sanzu/blob/main/connect/data/geoip/README.md">connect/<wbr>data/<wbr>geoip/<wbr>README.md</a><a href="https://github.com/henrynetworks/sanzu/blob/main/connect/data/exporters.csv">connect/<wbr>data/<wbr>exporters.csv</a></dd></div>
 </dl>
 <!-- /site:sheet -->
 </header>
@@ -167,9 +167,9 @@
 
 <h2 id="pipeline-forms">Native and Bloblang forms</h2>
 <p>Since 0.2.0 the hot path (decode, normalize, the four processors, enrichers, the row bytes) exists in two forms with the same output. The default is <strong>native</strong>: <code>sanzu_flow</code>, one Go processor in the Sanzu builds of Connect and Bento. The <strong>Bloblang</strong> form is the processors described on this page. Docker <code>CONNECT_PIPELINE</code>, Helm <code>connect.pipeline.mode</code> (<code>native</code> or <code>bloblang</code>); switching needs a Connect restart and changes nothing in the stored data.</p>
-<p>The native form takes 6.9 times less Connect CPU per stored row: 67 CPU-µs against 464 for the Bloblang form, measured end to end in exactly-once mode at 8,000 flows/s on the Docker load-test stack (2 Connect replicas x 5 CPUs), both forms in the same host state <span class="badge badge-measured">measured</span> (<a href="https://github.com/metajar/sanzu/blob/main/docs/benchmarks/connect-profile.md">connect-profile.md</a>). Tests check that both forms write the same row bytes, <code>enrich_missing</code> flags, <code>sanzu_enrich_*</code> metrics and DLQ records.</p>
+<p>The native form takes 6.9 times less Connect CPU per stored row: 67 CPU-µs against 464 for the Bloblang form, measured end to end in exactly-once mode at 8,000 flows/s on the Docker load-test stack (2 Connect replicas x 5 CPUs), both forms in the same host state <span class="badge badge-measured">measured</span> (<a href="https://github.com/henrynetworks/sanzu/blob/main/docs/benchmarks/connect-profile.md">connect-profile.md</a>). Tests check that both forms write the same row bytes, <code>enrich_missing</code> flags, <code>sanzu_enrich_*</code> metrics and DLQ records.</p>
 <p><strong>Fallback.</strong> A record the native form does not model exactly is handed, unchanged, to the Bloblang form and counted in <code>sanzu_flow_fallback_total{reason}</code>. The alert <code>SanzuFlowNativeFallback</code> fires when flows that are stored keep taking that path for 10 minutes. Accuracy is not affected; it costs CPU.</p>
-<p>Use <code>bloblang</code> only to run your own Bloblang processor in the hot path, or as a precaution if the native form misbehaves after an upgrade. Details: <a href="https://github.com/metajar/sanzu/blob/main/docs/enrichment.md#pipeline-forms">docs/enrichment.md</a>.</p>
+<p>Use <code>bloblang</code> only to run your own Bloblang processor in the hot path, or as a precaution if the native form misbehaves after an upgrade. Details: <a href="https://github.com/henrynetworks/sanzu/blob/main/docs/enrichment.md#pipeline-forms">docs/enrichment.md</a>.</p>
 <h2 id="enrichers">Enrichers: external sources</h2>
 <p>An <strong>enricher</strong> adds columns from a source outside the flow, through a Go SDK or a small HTTP protocol (<code>remote</code>), with the answers cached inside Connect. Three ship, all off by default: <code>netbox_device</code>, <code>netbox_interface</code> (NetBox 4.x) and <code>customer</code> (a CSV file or URL of customer prefixes). They run after the four processors, in both forms, and never write the processors' columns. See <a href="../operate/enrichers.html">Enrichers</a>.</p>
 <h2 id="misses-are-stored-never-dropped">Misses are stored, never dropped</h2>
@@ -287,7 +287,7 @@ max by (processor) (sanzu_enrich_data_age_seconds)</code></pre>
   <a class="pager-prev" href="../architecture/delivery.html" rel="prev"><span class="pager-dir">Previous</span><span class="pager-title">Delivery, retries and the DLQ</span></a>
   <a class="pager-next" href="../architecture/storage.html" rel="next"><span class="pager-dir">Next</span><span class="pager-title">Schema, rollups and retention</span></a>
 </nav>
-<p class="billing"><a href="https://github.com/metajar/sanzu/edit/main/pubhtml/architecture/enrichment.html">Edit this page on GitHub</a><span class="billing-sep" aria-hidden="true"></span><a href="https://github.com/metajar/sanzu/blob/main/pubhtml/architecture/enrichment.html">View page source</a><span class="billing-sep" aria-hidden="true"></span><span>Documents Sanzu 0.2.1</span></p>
+<p class="billing"><a href="https://github.com/henrynetworks/sanzu/edit/main/pubhtml/architecture/enrichment.html">Edit this page on GitHub</a><span class="billing-sep" aria-hidden="true"></span><a href="https://github.com/henrynetworks/sanzu/blob/main/pubhtml/architecture/enrichment.html">View page source</a><span class="billing-sep" aria-hidden="true"></span><span>Documents Sanzu 0.2.1</span></p>
 <!-- /site:pagefoot -->
 </main>
 <!-- site:toc -->
@@ -328,8 +328,8 @@ max by (processor) (sanzu_enrich_data_age_seconds)</code></pre>
     <img class="footer-mark" src="../assets/sanzu-mark.svg" alt="" width="28" height="28">
     <p class="footer-text">Sanzu is a self-hosted NetFlow, IPFIX and sFlow pipeline built from goflow2, Kafka, Redpanda Connect, ClickHouse and Grafana. Licensed under the Apache License 2.0.</p>
     <ul class="footer-links">
-      <li><a href="https://github.com/metajar/sanzu">Source on GitHub</a></li>
-      <li><a href="https://github.com/metajar/sanzu/blob/main/CHANGELOG.md">CHANGELOG.md</a></li>
+      <li><a href="https://github.com/henrynetworks/sanzu">Source on GitHub</a></li>
+      <li><a href="https://github.com/henrynetworks/sanzu/blob/main/CHANGELOG.md">CHANGELOG.md</a></li>
       <li><a href="../releases/index.html">Release notes</a></li>
     </ul>
   </div>

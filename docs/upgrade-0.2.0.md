@@ -91,7 +91,7 @@ chq() {                      # chq POD QUERY (port 9000: the image's client conf
 
 0.2.0 needs the Sanzu builds of Connect (`images.connect`; 0.1.1 ran the stock image, which this chart refuses) and of
 goflow2 (`images.goflow2`; the chart passes producer flags that the stock `netsampler/goflow2` image does not have, and
-refuses it). Both are public on ghcr.io (`ghcr.io/metajar/sanzu-connect:0.2.0`, `ghcr.io/metajar/sanzu-goflow2:0.2.0`) and are the
+refuses it). Both are public on ghcr.io (`ghcr.io/henrynetworks/sanzu-connect:0.2.0`, `ghcr.io/henrynetworks/sanzu-goflow2:0.2.0`) and are the
 chart's defaults: nothing to build. Only to use a registry of your own, build and push them:
 
 ```sh

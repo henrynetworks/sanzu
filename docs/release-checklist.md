@@ -40,13 +40,13 @@ Versions follow semantic versioning: a schema change that needs a migration, a c
    ```sh
    make connect-image goflow2-image
    V=$(cat VERSION)
-   for i in sanzu-connect sanzu-goflow2; do docker tag $i:$V ghcr.io/metajar/$i:$V && docker push ghcr.io/metajar/$i:$V; done
+   for i in sanzu-connect sanzu-goflow2; do docker tag $i:$V ghcr.io/henrynetworks/$i:$V && docker push ghcr.io/henrynetworks/$i:$V; done
    ```
 
    Both packages are public (checked on 2026-12-16); check that they still are. Record both digests.
 9. **Check as a stranger, without any login:**
    - The published images carry their licence texts:
-     `CONNECT_IMAGE=ghcr.io/metajar/sanzu-connect:$(cat VERSION) GOFLOW2_IMAGE=ghcr.io/metajar/sanzu-goflow2:$(cat VERSION) tests/licences_image.sh`
+     `CONNECT_IMAGE=ghcr.io/henrynetworks/sanzu-connect:$(cat VERSION) GOFLOW2_IMAGE=ghcr.io/henrynetworks/sanzu-goflow2:$(cat VERSION) tests/licences_image.sh`
    - Pull every default image of the chart and of the Docker stack. `DOCKER_CONFIG` points to an empty directory, so
      no stored login is used. (The Docker stack builds its own `sanzu-*` images; they have no registry name and are
      left out.)
