@@ -45,7 +45,7 @@ tests:
             exp_annotations:
               summary: 'sanzu-connect is consuming 3% slower than flows-raw is filling'
               description: 'Connect has committed more than 2% fewer records than arrived for 10 minutes, so the backlog is growing. Nothing is lost yet; flows reach ClickHouse later and later until retention deletes them unread.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaconsumerfallingbehind'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaconsumerfallingbehind'
 
   - name: 'falling behind near miss: 1.5% shortfall'
     interval: 15s
@@ -121,7 +121,7 @@ tests:
             exp_annotations:
               summary: 'sanzu-connect is 10m 59s behind on flows-raw'
               description: 'The oldest unread record of the worst partition has been more than 5 minutes old for 5 minutes. Flows reach ClickHouse that late.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkalagtimehigh'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkalagtimehigh'
 
   - name: 'lag time near miss: constantly 250 s behind'
     interval: 15s
@@ -173,7 +173,7 @@ tests:
             exp_annotations:
               summary: 'Partition 0 of flows-raw is not being consumed (500 records waiting)'
               description: 'sanzu-connect has committed nothing on this partition for more than 15 minutes while records wait. They are lost when they pass retention.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkapartitionstalled'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkapartitionstalled'
 
   - name: 'stalled near miss: slow, but commits every 9 minutes'
     interval: 15s
@@ -229,7 +229,7 @@ tests:
             exp_annotations:
               summary: 'Partition 0 of flows-raw receives records but has never been committed'
               description: 'Records have been arriving (100.0/s) for 15 minutes on a partition with no committed offset for sanzu-connect. Lag and age metrics do not cover it.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkapartitionunconsumed'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkapartitionunconsumed'
           - exp_labels:
               severity: 'warning'
               consumergroup: 'sanzu-connect'
@@ -238,7 +238,7 @@ tests:
             exp_annotations:
               summary: 'Partition 1 of flows-raw receives records but has never been committed'
               description: 'Records have been arriving (100.0/s) for 15 minutes on a partition with no committed offset for sanzu-connect. Lag and age metrics do not cover it.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkapartitionunconsumed'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkapartitionunconsumed'
 
   - name: 'unconsumed near miss: first commit after 10 minutes'
     interval: 15s
@@ -272,7 +272,7 @@ tests:
             exp_annotations:
               summary: 'Consumer group sanzu-connect has no members while records arrive'
               description: 'No Connect instance has been in the group for 5 minutes. Records wait in Kafka and are lost when they pass retention.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaconsumergroupempty'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaconsumergroupempty'
 
   - name: 'group empty: Kafka no longer knows the group'
     interval: 15s
@@ -292,7 +292,7 @@ tests:
             exp_annotations:
               summary: 'Consumer group sanzu-connect has no members while records arrive'
               description: 'No Connect instance has been in the group for 5 minutes. Records wait in Kafka and are lost when they pass retention.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaconsumergroupempty'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaconsumergroupempty'
 
   - name: 'group empty near miss: one member'
     interval: 15s
@@ -348,7 +348,7 @@ tests:
             exp_annotations:
               summary: 'Consumer group sanzu-connect membership changed 7 times in 30 minutes'
               description: 'Members keep joining and leaving. Consumption pauses during rebalances and uncommitted batches are read again (duplicates in at-least-once mode).'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkarebalancestorm'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkarebalancestorm'
 
   - name: 'rebalance near miss: 6 changes (three restarts)'
     interval: 15s
@@ -382,7 +382,7 @@ tests:
             exp_annotations:
               summary: '2 partitions of flows-raw are under-replicated'
               description: 'Some replicas have been out of sync for 10 minutes. One more broker failure can take partitions offline or lose records.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaunderreplicated'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaunderreplicated'
 
   - name: 'under-replicated near miss: 8 minute broker restart'
     interval: 15s
@@ -425,7 +425,7 @@ tests:
             exp_annotations:
               summary: 'Broker broker-0:9404 leads 3 partitions below min.insync.replicas'
               description: 'Writes with acks=all are refused for these partitions. goflow2 uses acks=all: it retries for about 3 minutes, then drops the flows and counts them (goflow2_kafka_dropped_flows_total).'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaunderminisr'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaunderminisr'
 
   - name: 'under min ISR near miss: 45 s, and a healthy broker'
     interval: 15s
@@ -457,7 +457,7 @@ tests:
             exp_annotations:
               summary: '2 Kafka partitions are offline'
               description: 'Partitions without a leader accept no writes and no reads. goflow2 has no durable buffer: flows it cannot produce for them are lost.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaofflinepartitions'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaofflinepartitions'
 
   - name: 'offline partitions: exporter leader -1'
     interval: 15s
@@ -478,7 +478,7 @@ tests:
             exp_annotations:
               summary: '1 Kafka partitions are offline'
               description: 'Partitions without a leader accept no writes and no reads. goflow2 has no durable buffer: flows it cannot produce for them are lost.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaofflinepartitions'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaofflinepartitions'
 
   - name: 'offline partitions: exporter has replicas but no leader'
     interval: 15s
@@ -501,7 +501,7 @@ tests:
             exp_annotations:
               summary: '1 Kafka partitions are offline'
               description: 'Partitions without a leader accept no writes and no reads. goflow2 has no durable buffer: flows it cannot produce for them are lost.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaofflinepartitions'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaofflinepartitions'
 
   - name: 'offline near miss: every partition has a leader'
     interval: 15s
@@ -561,7 +561,7 @@ tests:
             exp_annotations:
               summary: 'Connect is falling behind flows-raw and cannot scale out further'
               description: 'Consuming 5% slower than records arrive, with Connect at the partition count or the autoscaler maximum. Add CPU per replica, raise the maximum, or add partitions.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzuconnectscaleceiling'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzuconnectscaleceiling'
 
   - name: 'scale ceiling: a 3% shortfall is enough'
     interval: 15s
@@ -591,7 +591,7 @@ tests:
             exp_annotations:
               summary: 'Connect is falling behind flows-raw and cannot scale out further'
               description: 'Consuming 3% slower than records arrive, with Connect at the partition count or the autoscaler maximum. Add CPU per replica, raise the maximum, or add partitions.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzuconnectscaleceiling'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzuconnectscaleceiling'
 
   - name: 'scale ceiling near miss: 1.5% shortfall'
     interval: 15s
@@ -650,7 +650,7 @@ tests:
             exp_annotations:
               summary: 'Connect is falling behind flows-raw and cannot scale out further'
               description: 'Consuming 5% slower than records arrive, with Connect at the partition count or the autoscaler maximum. Add CPU per replica, raise the maximum, or add partitions.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzuconnectscaleceiling'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzuconnectscaleceiling'
 
   - name: 'scale ceiling near miss: room to scale (1 member, autoscaler 5 of 6, another HPA full)'
     interval: 15s
@@ -716,7 +716,7 @@ tests:
             exp_annotations:
               summary: 'ClickHouse clickhouse-01:9363 has 600 active parts in one partition'
               description: 'Above 500 for 15 minutes. At 1000 inserts are slowed, at 3000 they are refused and records back up in Kafka.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzuclickhousetoomanyparts'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzuclickhousetoomanyparts'
 
   - name: 'parts near miss: 450'
     interval: 15s
@@ -746,7 +746,7 @@ tests:
             exp_annotations:
               summary: 'ClickHouse clickhouse-01:9363 is delaying inserts'
               description: 'Inserts have been slowed for 5 minutes (1.00 delayed inserts/s) because of too many parts. Connect slows down and Kafka lag grows.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzuclickhouseinsertsdelayed'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzuclickhouseinsertsdelayed'
 
   - name: 'delayed near miss: one delayed insert'
     interval: 15s
@@ -792,7 +792,7 @@ tests:
             exp_annotations:
               summary: 'ClickHouse clickhouse-01:9363 rejected inserts'
               description: '1 inserts were refused in the last 5 minutes (too many parts). Connect retries them; check flows-dlq and Kafka lag.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzuclickhouseinsertsrejected'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzuclickhouseinsertsrejected'
 
   - name: 'rejected near miss: old rejections, counter flat'
     interval: 15s
@@ -822,7 +822,7 @@ tests:
             exp_annotations:
               summary: 'ClickHouse clickhouse-01:9363 has 4 read-only replicated tables'
               description: 'Inserts into these tables fail, so records back up in Kafka. Usually Keeper is down or unreachable. After a Keeper outage of more than 10 minutes run clickhouse/verify_rollups.sh for the hours from its start until Connect has caught up; SanzuRollupMismatch is the automatic signal. Runbook: docs/operations-runbook.md#sanzuclickhousereplicareadonly.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzuclickhousereplicareadonly'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzuclickhousereplicareadonly'
 
   - name: 'read-only near miss: 90 s Keeper election'
     interval: 15s
@@ -855,7 +855,7 @@ tests:
             exp_annotations:
               summary: 'ClickHouse clickhouse-01:9363 replication is 6m 40s behind'
               description: 'A replica has lagged more than 5 minutes for 10 minutes. Its query results miss recent flows.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzuclickhousereplicationlag'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzuclickhousereplicationlag'
 
   - name: 'replication lag near miss: 250 s'
     interval: 15s
@@ -889,7 +889,7 @@ tests:
             exp_annotations:
               summary: 'Newest stored flow is 11m 0s old'
               description: 'goflow2 is decoding flows but nothing newer than 5 minutes has reached sanzu.flows_local. Check Kafka lag, Connect errors and flows-dlq.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzudatastale'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzudatastale'
 
   - name: 'data stale near miss: always 240 s behind'
     interval: 15s
@@ -939,7 +939,7 @@ tests:
             exp_annotations:
               summary: 'No stored flows although the collector decodes 10.0/s'
               description: 'sanzu.flows_local has no rows while goflow2 is decoding flows. Check Connect errors, flows-dlq and Kafka lag.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzudatastale'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzudatastale'
 
   - name: 'no rows near miss: the SQL scrape is down, so nothing is known'
     interval: 15s
@@ -972,7 +972,7 @@ tests:
             exp_annotations:
               summary: '3% of decoded flows are not reaching flows-raw'
               description: 'For 15 minutes goflow2 has decoded more flows than Kafka appended. The missing flows are lost. Check goflow2 logs for produce errors and the Kafka brokers.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzucollectorkafkashortfall'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzucollectorkafkashortfall'
 
   - name: 'collector shortfall at 1.6 flows/s, just above the idle cut-off'
     interval: 15s
@@ -990,7 +990,7 @@ tests:
             exp_annotations:
               summary: '100% of decoded flows are not reaching flows-raw'
               description: 'For 15 minutes goflow2 has decoded more flows than Kafka appended. The missing flows are lost. Check goflow2 logs for produce errors and the Kafka brokers.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzucollectorkafkashortfall'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzucollectorkafkashortfall'
 
   - name: 'shortfall near miss: 1.5%'
     interval: 15s

@@ -51,7 +51,7 @@ ARG IMAGE_LICENSES
 LABEL org.opencontainers.image.title="sanzu-goflow2" \
       org.opencontainers.image.description="goflow2 v2.2.7 with a Kafka producer that rides out broker restarts" \
       org.opencontainers.image.licenses="${IMAGE_LICENSES}" \
-      org.opencontainers.image.source="https://github.com/metajar/sanzu" \
+      org.opencontainers.image.source="https://github.com/henrynetworks/sanzu" \
       org.opencontainers.image.base.name="github.com/netsampler/goflow2@${GOFLOW2_COMMIT}"
 RUN adduser -S -D -H -h / flow
 COPY --from=build /licenses /licenses

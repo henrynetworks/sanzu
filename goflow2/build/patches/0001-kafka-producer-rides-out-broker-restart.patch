@@ -225,7 +225,7 @@ index a275374..eddb505 100644
 --- a/pkg/goflow2/app/app.go
 +++ b/pkg/goflow2/app/app.go
 @@ -1,3 +1,5 @@
-+// Modified by the Sanzu project (github.com/metajar/sanzu), see goflow2/README.md.
++// Modified by the Sanzu project (github.com/henrynetworks/sanzu), see goflow2/README.md.
 +
  package app
  
@@ -258,7 +258,7 @@ index 0000000..7e4344c
 --- /dev/null
 +++ b/transport/kafka/duplicates_test.go
 @@ -0,0 +1,313 @@
-+// Added by the Sanzu project (github.com/metajar/sanzu), see goflow2/README.md.
++// Added by the Sanzu project (github.com/henrynetworks/sanzu), see goflow2/README.md.
 +
 +package kafka
 +
@@ -576,7 +576,7 @@ index 8faa0a5..90c9ac0 100644
 --- a/transport/kafka/kafka.go
 +++ b/transport/kafka/kafka.go
 @@ -1,7 +1,10 @@
-+// Modified by the Sanzu project (github.com/metajar/sanzu), see goflow2/README.md.
++// Modified by the Sanzu project (github.com/henrynetworks/sanzu), see goflow2/README.md.
 +
  // Package kafka implements a Kafka transport using sarama.
  package kafka
@@ -933,7 +933,7 @@ index 0000000..a37ff26
 --- /dev/null
 +++ b/transport/kafka/resilience_test.go
 @@ -0,0 +1,317 @@
-+// Added by the Sanzu project (github.com/metajar/sanzu), see goflow2/README.md.
++// Added by the Sanzu project (github.com/henrynetworks/sanzu), see goflow2/README.md.
 +
 +package kafka
 +
@@ -1255,7 +1255,7 @@ index 5c38e0f..3248cb1 100644
 --- a/transport/kafka/scram_client.go
 +++ b/transport/kafka/scram_client.go
 @@ -1,6 +1,8 @@
-+// Modified by the Sanzu project (github.com/metajar/sanzu), see goflow2/README.md.
++// Modified by the Sanzu project (github.com/henrynetworks/sanzu), see goflow2/README.md.
 +
  package kafka
  

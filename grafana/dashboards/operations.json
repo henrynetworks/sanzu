@@ -52,7 +52,7 @@
     {
       "type": "link",
       "title": "Runbook",
-      "url": "https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md",
+      "url": "https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md",
       "icon": "doc",
       "tooltip": "What each alert means and what to do",
       "targetBlank": true,

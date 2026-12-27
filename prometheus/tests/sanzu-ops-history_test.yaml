@@ -92,7 +92,7 @@ tests:
             exp_annotations:
               summary: 'Retention alerts for flows-raw are blind: Prometheus holds 1d 17h 59m 0s of history, they need 1d 18h 0m 0s'
               description: 'SanzuKafkaRetentionHeadroomLow and SanzuKafkaRetentionHeadroomCritical cannot see an unread record older than the history Prometheus holds, so they may stay silent while flows approach deletion. Normal for that long after a new Prometheus; otherwise raise the Prometheus retention time and size. Watch the lag age and FlowsDeletedUnread meanwhile.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzuprometheushistorytooshort'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzuprometheushistorytooshort'
 
   - name: 'history enough: exactly the 42 h needed stays quiet'
     interval: 1m
@@ -125,4 +125,4 @@ tests:
             exp_annotations:
               summary: 'Retention alerts for flows-raw may be blind: Prometheus history unknown (no prometheus_tsdb_lowest_timestamp_seconds)'
               description: 'The history Prometheus holds cannot be read because it does not scrape its own metrics, so whether SanzuKafkaRetentionHeadroomLow and SanzuKafkaRetentionHeadroomCritical can fire is unknown. They need 1d 18h 0m 0s. Let Prometheus scrape itself.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzuprometheushistorytooshort'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzuprometheushistorytooshort'

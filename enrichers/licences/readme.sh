@@ -6,7 +6,7 @@
 #   readme.sh base BASE_IMAGE           in the final stage, on the base image itself
 set -eu
 fail() { echo "readme.sh: FAIL: $*" >&2; exit 1; }
-repo=https://github.com/metajar/sanzu
+repo=https://github.com/henrynetworks/sanzu
 
 case "${1:-}" in
 head)

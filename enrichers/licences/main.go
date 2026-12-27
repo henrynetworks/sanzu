@@ -36,7 +36,7 @@ var allowed = []string{"Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "MIT
 const composite = "composite"
 
 const (
-	repository  = "https://github.com/metajar/sanzu"
+	repository  = "https://github.com/henrynetworks/sanzu"
 	goModule    = "go" // the index row of the Go distribution itself
 	indexName   = "INDEX.tsv"
 	ownLicences = "(Sanzu, no licence file)"

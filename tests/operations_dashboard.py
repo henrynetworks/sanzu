@@ -38,7 +38,7 @@ UID = "sanzu-operations"
 TITLE = "Sanzu operations"
 NO_QUERY = {"row", "text"}
 LINKS = {"/d/sanzu-pipeline-health",
-         "https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md"}
+         "https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md"}
 KUBERNETES_SERIES = re.compile(r"\b(kube_|kubelet_|container_)\w+")
 TOP_ROW = "Is the pipeline keeping up?"
 

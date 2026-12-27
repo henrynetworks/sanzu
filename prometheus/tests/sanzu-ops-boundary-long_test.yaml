@@ -44,7 +44,7 @@ tests:
             exp_annotations:
               summary: 'Oldest unread records on flows-raw have used 50.94% of retention'
               description: 'Time left before the oldest unread record may be deleted: about 2h 53m 20s. Unread records that pass retention are lost.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaretentionheadroomlow'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaretentionheadroomlow'
 
   - name: 'headroom low boundary: 10800 of 21800 s (49.54%) does not'
     interval: 30s
@@ -96,7 +96,7 @@ tests:
             exp_annotations:
               summary: 'Flows will be deleted unread: flows-raw retention is 76.06% used'
               description: 'Time left before the oldest unread record may be deleted: about 56m 40s (negative: already past retention). Raise the topic retention now, then fix consumption.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaretentionheadroomcritical'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkaretentionheadroomcritical'
 
   - name: 'headroom critical boundary: 10800 of 14600 s (73.97%) does not'
     interval: 30s
@@ -138,7 +138,7 @@ tests:
             exp_annotations:
               summary: 'Kafka disk kafka-disk:9100 is full in 2d 21h 36m 0s at the current rate'
               description: 'Free space has been shrinking fast enough to run out within 3 days. A full Kafka disk stops the broker: flows arriving after that are lost.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzukafkadiskfillingup'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzukafkadiskfillingup'
 
   - name: 'kafka disk boundary: full in 3.08 days does not'
     interval: 1m
@@ -170,7 +170,7 @@ tests:
             exp_annotations:
               summary: 'ClickHouse disk clickhouse-01:9363 is full in 2d 21h 36m 0s at the current rate'
               description: 'Free space has been shrinking fast enough to run out within 3 days. A full ClickHouse disk fails inserts: records wait in Kafka and are lost if they pass retention.'
-              runbook_url: 'https://github.com/metajar/sanzu/blob/main/docs/operations-runbook.md#sanzuclickhousediskfillingup'
+              runbook_url: 'https://github.com/henrynetworks/sanzu/blob/main/docs/operations-runbook.md#sanzuclickhousediskfillingup'
 
   - name: 'clickhouse disk boundary: full in 3.08 days does not'
     interval: 1m
