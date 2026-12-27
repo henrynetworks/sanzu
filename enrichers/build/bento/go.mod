@@ -7,9 +7,9 @@ replace github.com/henrynetworks/sanzu/enrichers => ../..
 replace github.com/henrynetworks/sanzu/enrichers/sink => ../../sink
 
 require (
-	github.com/jhump/protoreflect v1.15.6
 	github.com/henrynetworks/sanzu/enrichers v0.0.0
 	github.com/henrynetworks/sanzu/enrichers/sink v0.0.0
+	github.com/jhump/protoreflect v1.15.6
 	github.com/oschwald/geoip2-golang v1.9.0
 	github.com/warpstreamlabs/bento v1.23.0
 	google.golang.org/protobuf v1.36.12
